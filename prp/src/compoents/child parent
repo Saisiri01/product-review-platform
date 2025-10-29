@@ -1,0 +1,15 @@
+import React from 'react';
+
+
+const ChildComponent = (props) => {
+  
+  return (
+    <div style={{ padding: '10px', border: '1px solid blue', margin: '10px' }}>
+      <h3>Child Component</h3>
+      <p>Data received from Parent: <strong>{props.message}</strong></p>
+      <p>Number received: <strong>{props.count}</strong></p>
+    </div>
+  );
+};
+
+export default ChildComponent;
